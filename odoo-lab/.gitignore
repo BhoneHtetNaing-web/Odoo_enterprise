@@ -1,0 +1,7 @@
+﻿.env
+.env.*
+!.env.example
+backups/
+logs/
+config/odoo.conf
+config/odoo-master-password.txt

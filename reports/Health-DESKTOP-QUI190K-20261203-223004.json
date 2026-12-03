@@ -1,0 +1,62 @@
+﻿{
+    "ReportMetadata":  {
+                           "GeneratedAt":  "2026-12-03T22:30:10.2495982+06:30",
+                           "Computer":  "DESKTOP-QUI190K",
+                           "Technician":  "Tech-op",
+                           "ToolVersion":  "1.0.0"
+                       },
+    "OperatingSystem":  {
+                            "Name":  "Microsoft Windows 11 Pro",
+                            "Version":  "10.0.26300",
+                            "Build":  "26300",
+                            "Architecture":  "64-bit"
+                        },
+    "Hardware":  {
+                     "Manufacturer":  "ASUSTeK COMPUTER INC.",
+                     "Model":  "ASUS TUF Gaming F15 FX506LH_FX506LH",
+                     "Processor":  "Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz",
+                     "LogicalCores":  8,
+                     "TotalRAMGB":  7.84,
+                     "UsedRAMGB":  5.84,
+                     "FreeRAMGB":  2
+                 },
+    "Storage":  [
+                    {
+                        "Drive":  "C:",
+                        "TotalGB":  274.85,
+                        "FreeGB":  199.79,
+                        "UsedPercent":  27.31
+                    },
+                    {
+                        "Drive":  "D:",
+                        "TotalGB":  200.24,
+                        "FreeGB":  186.21,
+                        "UsedPercent":  7.01
+                    }
+                ],
+    "Network":  [
+                    {
+                        "Interface":  "vEthernet (Default Switch)",
+                        "IPv4":  "172.20.16.1",
+                        "Gateway":  "N/A",
+                        "DNS":  "fec0:0:0:ffff::1, fec0:0:0:ffff::2, fec0:0:0:ffff::3"
+                    },
+                    {
+                        "Interface":  "Wi-Fi",
+                        "IPv4":  "192.168.100.69",
+                        "Gateway":  "192.168.100.1",
+                        "DNS":  "192.168.100.1"
+                    },
+                    {
+                        "Interface":  "Ethernet",
+                        "IPv4":  "169.254.215.247",
+                        "Gateway":  "N/A",
+                        "DNS":  "fec0:0:0:ffff::1, fec0:0:0:ffff::2, fec0:0:0:ffff::3"
+                    }
+                ],
+    "SystemStatus":  {
+                         "LastBootTime":  "\/Date(1796208403500)\/",
+                         "UptimeDays":  1.22,
+                         "UptimeHours":  29.22
+                     }
+}

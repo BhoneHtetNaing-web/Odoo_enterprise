@@ -1,0 +1,11 @@
+﻿{
+    "Timestamp":  "2026-12-03T22:49:49.2558199+06:30",
+    "EmployeeID":  "EMP-2026-001",
+    "Username":  "lab.employee01",
+    "FullName":  "Lab Employee 01",
+    "Department":  "Operations",
+    "AccountStatus":  "Created",
+    "AccessLevel":  "Standard User",
+    "AdministratorAccess":  false,
+    "Technician":  "Tech-op"
+}

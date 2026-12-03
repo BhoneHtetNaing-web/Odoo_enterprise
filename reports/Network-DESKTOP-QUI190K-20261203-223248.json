@@ -1,0 +1,56 @@
+﻿{
+    "Metadata":  {
+                     "Computer":  "DESKTOP-QUI190K",
+                     "Technician":  "Tech-op",
+                     "GeneratedAt":  "2026-12-03T22:32:51.6432958+06:30",
+                     "Version":  "1.1.0"
+                 },
+    "Adapters":  [
+                     {
+                         "Adapter":  "Wi-Fi",
+                         "Status":  "Up",
+                         "LinkSpeed":  "144.4 Mbps",
+                         "IPv4":  "192.168.100.69",
+                         "DHCP":  true,
+                         "Gateway":  "192.168.100.1",
+                         "IPStatus":  "OK"
+                     },
+                     {
+                         "Adapter":  "vEthernet (Default Switch)",
+                         "Status":  "Up",
+                         "LinkSpeed":  "10 Gbps",
+                         "IPv4":  "172.20.16.1",
+                         "DHCP":  null,
+                         "Gateway":  {
+
+                                     },
+                         "IPStatus":  "OK"
+                     },
+                     {
+                         "Adapter":  "Ethernet",
+                         "Status":  "Disconnected",
+                         "LinkSpeed":  "0 bps",
+                         "IPv4":  "169.254.215.247",
+                         "DHCP":  true,
+                         "Gateway":  {
+
+                                     },
+                         "IPStatus":  "APIPA - DHCP Investigation Required"
+                     }
+                 ],
+    "GatewayTests":  [
+                         {
+                             "Interface":  "Wi-Fi",
+                             "Gateway":  "192.168.100.1",
+                             "Reachable":  true
+                         }
+                     ],
+    "Connectivity":  {
+                         "DNS":  "PASS",
+                         "HTTPS":  "PASS"
+                     },
+    "Recommendations":  [
+                            "Ethernet: Check Ethernet cable, switch port and DHCP availability.",
+                            "Ethernet: Adapter is not connected."
+                        ]
+}
